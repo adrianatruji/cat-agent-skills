@@ -37,7 +37,7 @@
   "qr-code-builder": 1,
   "redlining-content": 3,
   "regulation-monitor": 1,
-  "rich-html-presentation": 4,
+  "rich-html-presentation": 5,
   "root-cause-analysis": 0,
   "safety-incident-assist": 1,
   "scrollytelling-data": 10,
@@ -48,5 +48,6 @@
   "wcag-power-platform": 1,
   "what-to-use-when": 1,
   "wikipedia-human-style-writing": 2,
-  "work-brief": 2
+  "work-brief": 2,
+  "work-iq-sphere": 1
 }
